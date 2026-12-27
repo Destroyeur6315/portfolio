@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=4">
+  <link rel="stylesheet" href="assets/style.css?v=9">
 </head>
 <body>
   <main class="page">
@@ -45,7 +45,7 @@
         </div>
       </div>
       <h1>Romain Fillot</h1>
-      <p class="role">Développeur Python &amp; full stack · Clermont-Ferrand / Toulouse</p>
+      <p class="role"><span class="live-dot" aria-hidden="true"></span>Développeur Python &amp; full stack · Clermont-Ferrand / Toulouse</p>
       <p class="lead">
         Je conçois des applications métier, des API et des automatisations
         qui font gagner du temps aux équipes. Diplômé d'un Master en architecture des systèmes
@@ -60,21 +60,17 @@
       </nav>
     </header>
 
-    <!-- Impact en un coup d'œil -->
+    <!-- Chiffres clés : à mettre à jour au fil des expériences -->
     <section class="impact" aria-labelledby="impact-title">
-      <h2 id="impact-title">Résultats en entreprise</h2>
+      <h2 id="impact-title">En quelques chiffres</h2>
       <div class="highlights">
         <div>
-          <strong>Jours → minutes</strong>
-          <span>pour facturer les grilles tarifaires de 250 clients</span>
+          <strong>3 ans</strong>
+          <span>d'expérience en entreprise, alternance comprise</span>
         </div>
         <div>
-          <strong>+30 %</strong>
-          <span>de commandes mensuelles après la refonte d'un e-commerce</span>
-        </div>
-        <div>
-          <strong>90 %</strong>
-          <span>de précision sur un modèle de reconnaissance de gestes</span>
+          <strong>2 projets</strong>
+          <span>personnels, en ligne et disponibles</span>
         </div>
       </div>
     </section>
@@ -204,29 +200,118 @@
       </div>
     </section>
 
-    <!-- Compétences -->
+    <!-- Compétences
+         class="chip chip--now" = techno utilisée en ce moment (poste actuel ou projet en cours) -->
     <section id="competences" class="block">
       <h2>Compétences</h2>
       <div class="block-body">
-        <dl class="list">
-          <div><dt>Backend</dt><dd>Python, FastAPI, Flask, API REST, SQL</dd></div>
-          <div><dt>Frontend</dt><dd>JavaScript, Angular, Vue.js, HTML/CSS, Tailwind</dd></div>
-          <div><dt>Data &amp; cloud</dt><dd>Azure, Databricks, PostgreSQL, SQL Server, MySQL</dd></div>
-          <div><dt>Qualité &amp; DevOps</dt><dd>Docker, Git, CI/CD, pytest, SonarQube, Grafana, Prometheus</dd></div>
-          <div><dt>IA</dt><dd>Claude Code au quotidien <span class="muted">· CLAUDE.md et skills de conventions par projet</span></dd></div>
-        </dl>
+        <div class="panel">
+          <div class="skill-row">
+            <h3>Backend</h3>
+            <div>
+              <ul class="chips">
+                <li class="chip chip--now">Python</li>
+                <li class="chip chip--now">FastAPI</li>
+                <li class="chip">Flask</li>
+                <li class="chip">Node.js</li>
+                <li class="chip">Express</li>
+                <li class="chip">PHP</li>
+                <li class="chip">API REST</li>
+              </ul>
+            </div>
+          </div>
+          <div class="skill-row">
+            <h3>Frontend</h3>
+            <div>
+              <ul class="chips">
+                <li class="chip">JavaScript</li>
+                <li class="chip chip--now">Angular</li>
+                <li class="chip chip--now">Vue.js</li>
+                <li class="chip">HTML/CSS</li>
+                <li class="chip">Tailwind</li>
+                <li class="chip">Bootstrap</li>
+              </ul>
+            </div>
+          </div>
+          <div class="skill-row">
+            <h3>Bases de données</h3>
+            <div>
+              <ul class="chips">
+                <li class="chip">SQL</li>
+                <li class="chip chip--now">PostgreSQL</li>
+                <li class="chip chip--now">MySQL</li>
+                <li class="chip">SQL Server</li>
+                <li class="chip">SQLite</li>
+              </ul>
+            </div>
+          </div>
+          <div class="skill-row">
+            <h3>Data &amp; cloud</h3>
+            <div>
+              <ul class="chips">
+                <li class="chip">Azure</li>
+                <li class="chip">Databricks</li>
+                <li class="chip">pandas</li>
+                <li class="chip">NumPy</li>
+                <li class="chip">auto-sklearn</li>
+              </ul>
+            </div>
+          </div>
+          <div class="skill-row">
+            <h3>Qualité &amp; DevOps</h3>
+            <div>
+              <ul class="chips">
+                <li class="chip chip--now">Docker</li>
+                <li class="chip">Git</li>
+                <li class="chip">CI/CD</li>
+                <li class="chip chip--now">Azure DevOps</li>
+                <li class="chip">GitHub Actions</li>
+                <li class="chip">pytest</li>
+                <li class="chip">SonarQube</li>
+                <li class="chip">Grafana</li>
+                <li class="chip">Prometheus</li>
+              </ul>
+            </div>
+          </div>
+          <div class="skill-row">
+            <h3>IA</h3>
+            <div>
+              <ul class="chips">
+                <li class="chip chip--now">Claude Code</li>
+              </ul>
+              <p class="skill-note">CLAUDE.md et skills de conventions par projet</p>
+            </div>
+          </div>
+        </div>
+        <p class="legend"><span class="legend-mark" aria-hidden="true"></span>En vert : ce que j'utilise en ce moment</p>
       </div>
     </section>
 
     <!-- Formation -->
-    <section class="block">
+    <section id="formation" class="block">
       <h2>Formation</h2>
       <div class="block-body">
-        <dl class="list">
-          <div><dt>2024 — 2026</dt><dd>Master Architecture des SI <span class="muted">· École Hexagone</span></dd></div>
-          <div><dt>2021 — 2024</dt><dd>BUT Informatique <span class="muted">· UCA, dont un semestre à l'UQAC (Canada)</span></dd></div>
-          <div><dt>Langues</dt><dd>Anglais B2 <span class="muted">· TOEIC 835/990</span></dd></div>
-        </dl>
+        <div class="panel">
+          <ol class="timeline">
+            <li>
+              <p class="date">2024 — 2026</p>
+              <h3>Master Architecture des SI</h3>
+              <p class="school">École Hexagone</p>
+            </li>
+            <li>
+              <p class="date">2021 — 2024</p>
+              <h3>BUT Informatique</h3>
+              <p class="school">UCA, dont un semestre à l'UQAC (Canada)</p>
+            </li>
+          </ol>
+          <div class="language">
+            <div>
+              <h3>Anglais</h3>
+              <p class="school">Niveau B2</p>
+            </div>
+            <p class="score"><strong>835</strong> / 990 <span>TOEIC</span></p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -248,7 +333,11 @@
         <a class="email" href="mailto:romain.fillot.pro@proton.me?subject=Prise%20de%20contact%20depuis%20ton%20portfolio">romain.fillot.pro@proton.me</a>
         <button id="copy" type="button" class="copy">Copier</button>
       </p>
-      <p class="fine">© <span id="year">2026</span> Romain Fillot</p>
+      <!-- Date à mettre à jour à chaque modification (attribut datetime + texte) -->
+      <div class="fine">
+        <span>© <span id="year">2026</span> Romain Fillot</span>
+        <span>Dernière mise à jour : <time datetime="2026-12-26">26 décembre 2026</time></span>
+      </div>
     </footer>
 
   </main>
